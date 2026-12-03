@@ -13,13 +13,8 @@ Focused on building things that work. Always learning.
 
 ---
 
-#### Backend
-<img src="https://skillicons.dev/icons?i=laravel,php,java,spring,python,django&theme=dark" />
-
-#### Frontend & Mobile
-<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,flutter,dart&theme=dark" />
-
-#### Database & Tools
-<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,docker,git,github,githubactions,postman&theme=dark" />
+<img height="32" src="https://skillicons.dev/icons?i=laravel,php,java,spring,python,django,react,nextjs,js,ts,html&theme=dark&perline=11" />
+<br/>
+<img height="32" src="https://skillicons.dev/icons?i=css,flutter,dart,postgres,mysql,supabase,docker,git,github,githubactions,postman&theme=dark&perline=11" />
 
 </div>
